@@ -12,11 +12,15 @@ export const navigation = [
 ];
 
 export const highlights = [
-  { value: '680', label: 'Citations' }, { value: '9', label: 'h-index' }, { value: '9', label: 'Journal articles' }, { value: '3', label: 'Horizon Europe projects' },
+  { value: '706', label: 'Citations' },
+  { value: '9', label: 'h-index' },
+  { value: '9', label: 'i10-index' },
+  { value: '10', label: 'Journal articles' },
+  { value: '3', label: 'Horizon Europe projects' },
 ];
 
 export const scholarMetrics = {
-  asOf: '28 September 2026',
+  asOf: '15 December 2026',
 };
 
 export const researchAreas = [
